@@ -1,0 +1,22 @@
+package {
+    default_applicable_licenses: ["external_rust_wgpu_license"],
+}
+
+license {
+    name: "external_rust_wgpu_license",
+    visibility: [":__subpackages__"],
+    license_kinds: [
+        "SPDX-license-identifier-Apache-2.0",
+    ],
+    license_text: [
+        "LICENSE.APACHE",
+    ],
+}
+
+filegroup {
+    name: "external_rust_wgpu_license_text",
+    srcs: [
+        "LICENSE.APACHE",
+    ],
+    visibility: [":__subpackages__"],
+}

@@ -1,0 +1,59 @@
+{
+  "features": [
+    "glsl-out",
+    "spv-out",
+    "wgsl-in",
+    "wgsl-out"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "apex_available": [
+    "//apex_available:platform"
+  ],
+  "extra_cfg": [
+    "glsl_out",
+    "spv_out",
+    "std",
+    "wgsl_out"
+  ],
+  "module_name_overrides": {
+    "libcodespan_reporting": "libcodespan_reporting_0_12",
+    "libhashbrown": "libhashbrown_0_15",
+    "librustc_hash": "librustc_hash_1",
+    "libspirv": "libspirv_0_3"
+  },
+  "package": {
+    "naga": {
+      "license_text": [
+        ":external_rust_wgpu_license_text"
+      ]
+    }
+  },
+  "workspace_excludes": [
+    "cts_runner",
+    "deno_webgpu",
+    "hlsl-snapshots",
+    "lock-analyzer",
+    "naga-cli",
+    "naga-fuzz",
+    "naga-xtask",
+    "player",
+    "wgpu",
+    "wgpu-benchmark",
+    "wgpu-core",
+    "wgpu-core-deps-apple",
+    "wgpu-core-deps-emscripten",
+    "wgpu-core-deps-wasm",
+    "wgpu-core-deps-windows-linux-android",
+    "wgpu-example-01-hello-compute",
+    "wgpu-example-02-hello-window",
+    "wgpu-example-custom-backend",
+    "wgpu-examples",
+    "wgpu-hal",
+    "wgpu-info",
+    "wgpu-macros",
+    "wgpu-test",
+    "wgpu-types",
+    "wgpu-xtask"
+  ]
+}
